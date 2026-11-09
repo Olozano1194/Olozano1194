@@ -1,30 +1,34 @@
 # 💫 About Me:
-¡Hola 👋! Soy Oscar
+# ¡Hola! Soy Oscar
 
-Un desarrollador Front-End colombiano apasionado por crear interfaces web intuitivas y con buen diseño. Tras graduarme en Ingeniería de Sistemas en 2022, he estado construyendo y puliendo mis habilidades mediante proyectos prácticos y aprendizaje continuo.
+**Desarrollador Front-End colombiano** | Ingeniero de Sistemas (2022)
 
-Mi stack principal y tecnologías que manejo:
+Me dedico a construir interfaces web claras, bien diseñadas y pensadas para quien las usa. Me muevo con comodidad entre el frontend, el backend y las aplicaciones de escritorio, y aprendo mejor construyendo proyectos reales.
 
-Frontend: React, TypeScript, Tailwind CSS
+## 🛠️ Stack
 
-Maquetación: HTML Semántico, CSS puro
+| Área | Tecnologías |
+|---|---|
+| **Frontend** | React, TypeScript, Tailwind CSS, Vite |
+| **Maquetación** | HTML semántico, CSS puro |
+| **Backend** | Django, Express |
+| **Bases de datos** | MySQL, MongoDB |
+| **Escritorio** | Tauri, PyInstaller |
+| **Herramientas** | Git |
 
-Backend & Bases de Datos: Django, Express, MySQL, MongoDB
+## 🚀 En lo que estoy trabajando
 
-Herramientas: Git
+**FiadoApp**: aplicación de escritorio híbrida para Windows, con frontend en React + TypeScript (Vite) y backend en Django, empaquetada con Tauri y PyInstaller.
 
-Un poco más sobre mí:
+## 🤝 Experiencia y formación
 
-🤝 Disfruto del trabajo en equipo y ya tengo experiencia colaborando en proyectos simulados de desarrollo con No-Country.
+- Trabajo en equipo en proyectos de desarrollo simulados con **No-Country**.
+- Formación complementaria en **Oracle, Alura-Latam, MinTic y Platzi**.
+- Inglés a nivel básico, que sigo mejorando.
 
-🚀 Soy una persona curiosa y autodidacta, siempre en busca de nuevos desafíos que me permitan seguir creciendo profesionalmente.
+## 📫 Hablemos
 
-📚 Mi formación ha sido complementada con cursos de plataformas como Oracle, Alura-Latam, MinTic y Platzi.
-
-🗣️ Tengo un nivel básico de inglés y muchas ganas de aplicar todo lo que sé en proyectos reales y retadores.
-
-¿Tienes una idea o proyecto en mente? ¡Hablemos! Estoy siempre abierto a nuevas oportunidades.
-
+Estoy abierto a oportunidades laborales y a proyectos reales donde pueda aportar y seguir creciendo. Si tienes una idea o una vacante, escríbeme.
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/olozano94) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/olozanobocanegra) 
