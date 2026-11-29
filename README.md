@@ -17,17 +17,38 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 - **Escritorio:** Tauri, PyInstaller
 - **Herramientas:** Git, GitHub
 
+## 💻 Tech Stack
+
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
 ## Proyectos destacados
 
 - **FiadoApp** — aplicación de escritorio para Windows para tiendas de barrio. Gestiona ventas, inventario, clientes y créditos (fiado), con reportes y exportación de datos. Frontend en React + TypeScript (Vite), backend en Django, empaquetado con Tauri y PyInstaller.
 - **ControlFit** — sistema full stack para la gestión integral de membresías en gimnasios: usuarios, miembros, membresías, pagos, calendario de eventos, notificaciones automáticas y solicitudes de demo. Frontend en React + TypeScript (Vite) y backend en Django REST Framework.
-- **EduControl** - sistema web para la gestion educativa: instituciones, docentes, estudiantes, roles y usuarios, con paneles diferenciados por rol. Frontend en React + TypeScript + Tailwind CSS.
+- **EduControl** — sistema web para la gestión educativa: instituciones, docentes, estudiantes, roles y usuarios, con paneles diferenciados por rol. Frontend en React + TypeScript + Tailwind CSS.
 
 ## Formación y experiencia
 
 - Trabajo en equipo en proyectos de desarrollo simulados con **No-Country**.
 - Formación complementaria en **Oracle, Alura Latam, MinTic y Platzi**.
 - Ingeniero de Sistemas (2022).
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Olozano1194&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Olozano1194&theme=tokyonight&hide_border=false)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Olozano1194&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ## Contacto
 
