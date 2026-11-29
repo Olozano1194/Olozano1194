@@ -21,7 +21,7 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 
 - **FiadoApp** — aplicación de escritorio para Windows para tiendas de barrio. Gestiona ventas, inventario, clientes y créditos (fiado), con reportes y exportación de datos. Frontend en React + TypeScript (Vite), backend en Django, empaquetado con Tauri y PyInstaller.
 - **ControlFit** — sistema full stack para la gestión integral de membresías en gimnasios: usuarios, miembros, membresías, pagos, calendario de eventos, notificaciones automáticas y solicitudes de demo. Frontend en React + TypeScript (Vite) y backend en Django REST Framework.
-- **EduControl** — proyecto frontend desarrollado con React, TypeScript y Tailwind CSS.
+- **EduControl** - sistema web para la gestion educativa: instituciones, docentes, estudiantes, roles y usuarios, con paneles diferenciados por rol. Frontend en React + TypeScript + Tailwind CSS.
 
 ## Formación y experiencia
 
