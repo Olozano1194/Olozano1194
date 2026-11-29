@@ -1,4 +1,4 @@
-# 👋 Hola, soy Oscar
+# Hola, soy Oscar
 
 Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa el desarrollo web y de escritorio, y aprendo construyendo proyectos reales. Me muevo entre frontend, backend y aplicaciones de escritorio, con foco en escribir código claro y ordenado.
 
@@ -20,8 +20,8 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 ## Proyectos destacados
 
 - **FiadoApp** — aplicación de escritorio para Windows para tiendas de barrio. Gestiona ventas, inventario, clientes y créditos (fiado), con reportes y exportación de datos. Frontend en React + TypeScript (Vite), backend en Django, empaquetado con Tauri y PyInstaller.
-- **ControlFit** — proyecto full stack desarrollado con React, Tailwind y Django REST Framework.
-- **EduControl** — proyecto desarrollado con React, TypeScript y Tailwind.
+- **ControlFit** — sistema full stack para la gestión integral de membresías en gimnasios: usuarios, miembros, membresías, pagos, calendario de eventos, notificaciones automáticas y solicitudes de demo. Frontend en React + TypeScript (Vite) y backend en Django REST Framework.
+- **EduControl** — proyecto frontend desarrollado con React, TypeScript y Tailwind CSS.
 
 ## Formación y experiencia
 
