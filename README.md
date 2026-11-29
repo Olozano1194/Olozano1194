@@ -1,6 +1,6 @@
 # Hola, soy Oscar
 
-Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa el desarrollo web y de escritorio, y aprendo construyendo proyectos reales. Me muevo entre frontend, backend y aplicaciones de escritorio, con foco en escribir código claro y ordenado.
+Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa el desarrollo web y de escritorio, y aprendo construyendo proyectos reales. Me muevo entre frontend, backend, con foco en escribir código claro y ordenado.
 
 ## Sobre mí
 
@@ -14,10 +14,9 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 - **Frontend:** React, TypeScript, Tailwind CSS, Vite
 - **Backend:** Django, Express
 - **Bases de datos:** MySQL, MongoDB
-- **Escritorio:** Tauri, PyInstaller
 - **Herramientas:** Git, GitHub
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Lenguajes
 
@@ -32,7 +31,6 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### Bases de datos
 
@@ -55,7 +53,7 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 - Formación complementaria en **Oracle, Alura Latam, MinTic y Platzi**.
 - Ingeniero de Sistemas (2022).
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=Olozano1194&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Olozano1194&theme=tokyonight&hide_border=false)
