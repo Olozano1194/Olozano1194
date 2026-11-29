@@ -1,13 +1,13 @@
 # 👋 Hola, soy Oscar
 
-Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa el desarrollo web y de escritorio, y aprendo construyendo proyectos.
+Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa el desarrollo web y de escritorio, y aprendo construyendo proyectos reales. Me muevo entre frontend, backend y aplicaciones de escritorio, con foco en escribir código claro y ordenado.
 
 ## Sobre mí
 
-- Trabajo con frontend, backend y aplicaciones de escritorio.
-- Me gusta escribir código claro y ordenado.
+- Trabajo con frontend, backend y aplicaciones de escritorio (a nivel básico en escritorio).
+- Me gusta construir interfaces claras y productos que resuelvan problemas reales.
 - Disfruto los proyectos donde se integran varias tecnologías.
-- Inglés a nivel básico.
+- Trabajo bien en equipo y sigo mejorando mi inglés (nivel básico).
 
 ## Stack
 
@@ -17,18 +17,27 @@ Desarrollador de software colombiano e Ingeniero de Sistemas (2022). Me interesa
 - **Escritorio:** Tauri, PyInstaller
 - **Herramientas:** Git, GitHub
 
-## Proyecto destacado
+## Proyectos destacados
 
-**FiadoApp** — aplicación de escritorio para Windows para tiendas de barrio. Gestiona ventas, inventario, clientes y créditos (fiado), con reportes y exportación de datos. Frontend en React + TypeScript (Vite), backend en Django, empaquetado con Tauri y PyInstaller.
+- **FiadoApp** — aplicación de escritorio para Windows para tiendas de barrio. Gestiona ventas, inventario, clientes y créditos (fiado), con reportes y exportación de datos. Frontend en React + TypeScript (Vite), backend en Django, empaquetado con Tauri y PyInstaller.
+- **ControlFit** — proyecto full stack desarrollado con React, Tailwind y Django REST Framework.
+- **EduControl** — proyecto desarrollado con React, TypeScript y Tailwind.
 
 ## Formación y experiencia
 
 - Trabajo en equipo en proyectos de desarrollo simulados con **No-Country**.
 - Formación complementaria en **Oracle, Alura Latam, MinTic y Platzi**.
+- Ingeniero de Sistemas (2022).
 
 ## Contacto
 
-Abierto a oportunidades y a proyectos donde pueda aportar y seguir aprendiendo.
+Abierto a oportunidades y a proyectos donde pueda aportar y seguir aprendiendo. Si tienes una idea o una vacante, escríbeme.
 
-- LinkedIn: https://linkedin.com/in/olozanobocanegra
-- Discord: https://discord.gg/olozano94
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/olozanobocanegra)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/olozano94)
+
+---
+
+## 💰 Apóyame
+
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Olozano1194)
